@@ -531,3 +531,28 @@ footer {
         justify-content: center;
     }
 }
+
+/* --- BOTÓN DE PRÉSTAMO Y CONFIRMACIÓN --- */
+.btn-prestamo {
+    background-color: #8E4722;
+    color: #FFFFFF;
+    border: 1px solid #8E4722;
+    border-radius: 8px;
+    padding: 0.65rem 1.3rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.btn-prestamo:hover {
+    background-color: #6E3517;
+    border-color: #6E3517;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(142, 71, 34, 0.22);
+}
+
+.btn-prestamo:active {
+    transform: translateY(0);
+}

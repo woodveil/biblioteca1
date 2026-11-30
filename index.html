@@ -18,7 +18,7 @@
                 <li><a href="#inicio" onclick="goToSlide(0, event)">Inicio</a></li>
                 <li><a href="#equipo" onclick="goToSlide(1, event)">Integrantes</a></li>
                 <li><a href="#enlaces">Módulos</a></li>
-                <li><a href="catálogo.html">Catálogo</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
             </ul>
         </nav>
 
@@ -50,10 +50,12 @@
                                 <p>Búsqueda rápida de ejemplares disponibles.</p>
                             </div>
                         </div>
-                        <div class="highlight-item">
+
+                        <!-- Botón con JS para ir a la página de acceso comunitario -->
+                        <div class="highlight-item" style="cursor: pointer;" onclick="irAlAcceso()">
                             <span class="hi-icon"></span>
                             <div>
-                                <h4>Acceso Comunitario</h4>
+                                <h4>Acceso Comunitario →</h4>
                                 <p>Préstamos ágiles para estudiantes y vecinos.</p>
                             </div>
                         </div>
@@ -192,9 +194,13 @@
 
     <!-- Script de control -->
     <script>
-        // --- 1. Redirección al Catálogo con JS ---
+        // --- 1. Redirección al Catálogo y Acceso Comunitario con JS ---
         function irAlCatalogo() {
-            window.location.href = 'catálogo.html';
+            window.location.href = 'catalogo.html';
+        }
+
+        function irAlAcceso() {
+            window.location.href = 'acceso.html';
         }
 
         // --- 2. Lógica del Carrusel ---
